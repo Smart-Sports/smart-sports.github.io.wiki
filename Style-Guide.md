@@ -2,7 +2,7 @@
 
 ## Fonts
 
-The font used for the SmartSports Solutions logo is **Rezland** by Frasier Davidson. From [DaFont](http://www.dafont.com/rezland.font)
+The font used for the SmartSports Solutions logo is **Rezland** by Frasier Davidson from [DaFont](http://www.dafont.com/rezland.font)
 
 The primary font used throughout the website is **Lato** from [Google Fonts](https://www.google.com/fonts#QuickUsePlace:quickUse)
 
