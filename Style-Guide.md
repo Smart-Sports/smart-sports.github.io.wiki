@@ -9,3 +9,7 @@ The primary font used throughout the website is **Lato** from [Google Fonts](htt
 The secondary font for headers is **Roboto Condensed** from [Google Fonts](https://www.google.com/fonts)
 
 The website also uses fonts as icons from [Font Awesome](http://fontawesome.io/)
+
+## Colours
+
+Logo gradient: #022c42 Dark Blue | #232323 Dark Grey
