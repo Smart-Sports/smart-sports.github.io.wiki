@@ -12,6 +12,6 @@ The website also uses fonts as icons from [Font Awesome](http://fontawesome.io/)
 
 ## Colours
 
-Logo gradient: #022c42 Dark Blue | #232323 Dark Grey
+Logo gradient: **#022c42** Dark Blue | **#232323** Dark Grey
 
 Most other colours follow the conventions set out by the [StatsOne Web Style Guide](https://github.com/Smart-Sports/statsone-web/wiki/Web-Style-Guide)
